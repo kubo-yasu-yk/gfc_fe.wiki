@@ -1,12 +1,12 @@
-# Main Language
+## Main Language
 - [TypeScript](https://www.typescriptlang.org)
 
-# Frontend
+## Frontend
 - [Deno](https://deno.land): Runtime
 - [Fresh](https://fresh.deno.dev): Framework SSR
 - [TailwindCSS](https://tailwindcss.com/docs/installation): CSS
 
-# Backend
+## Backend
 - [Fastify](https://www.fastify.io): Web API
 - [PRISMA](https://www.prisma.io): ORM
 - [Sqlite](https://www.sqlite.org/index.html): DB
