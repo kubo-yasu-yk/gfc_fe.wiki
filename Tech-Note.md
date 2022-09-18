@@ -10,3 +10,6 @@
 - [Fastify](https://www.fastify.io): Web API
 - [PRISMA](https://www.prisma.io): ORM
 - [Sqlite](https://www.sqlite.org/index.html): DB
+
+## DBaaS
+- [supabase](https://supabase.com/)
