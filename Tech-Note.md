@@ -13,3 +13,7 @@
 
 ## DBaaS
 - [supabase](https://supabase.com/)
+
+## Repo
+- https://github.com/shingo1551/fresh-app
+- https://github.com/shingo1551/fresh-board
