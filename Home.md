@@ -1,1 +1,1 @@
-Welcome to the gfc_fe wiki!
+* [Tech Note](https://github.com/kubo-yasu0716/gfc_fe/wiki/Tech-Note)
